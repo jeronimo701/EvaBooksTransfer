@@ -1,0 +1,7 @@
+{
+  "id": "ru.jeronimo701.evabooks",
+  "url": "https://github.com/jeronimo701/EvaBooksTransfer",
+  "author": "jeronimo701",
+  "name": "Полка от Евы",
+  "additionalSettings": "{\"fallbackToOlderReleases\":true,\"includePrereleases\":true,\"apkFilterRegEx\":\"^EvaBooksTransfer.*\\\\.apk$\"}"
+}

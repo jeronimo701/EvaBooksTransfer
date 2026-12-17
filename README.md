@@ -1,8 +1,16 @@
+![Полка от Евы](docs/banner.svg)
+
 # Полка от Евы 😉
 
-**Книги с телефона на XTEINK, без кабеля.** Android-приложение для тех, кто читает на X4 Pro с CrossPoint или inkMOD. Можно скачать книгу из OPDS, отправить её на читалку, подготовить карту по Wi‑Fi или сохранить всю структуру одним ZIP.
+[**Скачать последнюю тестовую версию**](https://github.com/jeronimo701/EvaBooksTransfer/releases)
 
-[Скачать APK 0.1.12](https://github.com/jeronimo701/EvaBooksTransfer/releases/download/v0.1.12/EvaBooksTransfer-0.1.12.apk) · [Что нового и исходники](https://github.com/jeronimo701/EvaBooksTransfer/releases/tag/v0.1.12) · [Все проекты](https://jeronimo701.github.io/)
+[![Добавить в Obtainium](docs/add-to-obtainium.svg)](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522ru.jeronimo701.evabooks%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjeronimo701%252FEvaBooksTransfer%2522%252C%2522author%2522%253A%2522jeronimo701%2522%252C%2522name%2522%253A%2522%25D0%259F%25D0%25BE%25D0%25BB%25D0%25BA%25D0%25B0%2520%25D0%25BE%25D1%2582%2520%25D0%2595%25D0%25B2%25D1%258B%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522fallbackToOlderReleases%255C%2522%253Atrue%252C%255C%2522includePrereleases%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EEvaBooksTransfer.%252A%255C%255C%255C%255C.apk%2524%255C%2522%257D%2522%257D)
+
+Пока доступны только предварительные сборки; кнопка Obtainium включает их проверку.
+
+Для автоматических обновлений установите [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest), затем нажмите кнопку выше и подтвердите добавление приложения.
+
+**Книги с телефона на XTEINK, без кабеля.** Android-приложение для тех, кто читает на X4 Pro с CrossPoint или inkMOD. Можно скачать книгу из OPDS, отправить её на читалку, подготовить карту по Wi‑Fi или сохранить всю структуру одним ZIP.
 
 Android 8.0+. Первый публичный пререлиз.
 
@@ -37,4 +45,3 @@ Android 8.0+. Первый публичный пререлиз.
 ## Исходники и материалы
 
 В релизе есть APK, снимок исходников с `Build.ps1` и контрольные суммы. Для сборки нужны JDK и Android SDK / Build Tools. Ключ релизной подписи не входит в архив. Лицензии **Ubuntu**, **Literata** и **Bitter** приложены к соответствующим семействам; информация об изображениях — в [уведомлении о материалах](THIRD-PARTY-NOTICES.md).
-
